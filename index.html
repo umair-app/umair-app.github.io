@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Perfect Ball Sort</title>
 <link rel="icon" href="icon.png">
+<meta name="description" content="Tap a tube, move the balls, and give every color its own tube.">
+<meta property="og:title" content="Perfect Ball Sort">
+<meta property="og:description" content="Tap a tube, move the balls, and give every color its own tube.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://umair-app.github.io/">
+<meta property="og:image" content="https://umair-app.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>*{box-sizing:border-box;margin:0}
 body{font:18px/1.6 system-ui,sans-serif;color:#4a4177;background:#fdf3e0;padding:24px 16px 48px}
 main{max-width:720px;margin:auto}
@@ -18,15 +27,25 @@ p+p{margin-top:10px}
 p{overflow-wrap:anywhere}
 a{color:#6a32dc}
 .start{text-align:center}
-.start img{width:128px;height:128px;border-radius:28px;margin-bottom:16px}
+.logo{display:block;width:min(100%,420px);height:auto;margin:0 auto 8px}
+.line{font-size:20px;color:#2a1f7a}
+.buttons{margin:22px 0 26px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.get,.soon{display:inline-block;padding:14px 28px;border-radius:99px;font-weight:700;font-size:19px;line-height:1.3}
+.get{background:#1f7a08;color:#fff;text-decoration:none;box-shadow:0 5px 0 #14540a}
+.soon{font-size:17px;padding-inline:20px;background:#efe6ff;color:#4a1f9e}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.shots img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 4px 14px #2a1f7a33}
+ul{display:inline-block;text-align:left;margin-top:24px;padding-left:22px}
 nav{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;max-width:720px;margin:28px auto 0}</style>
 </head>
 <body>
 <main>
 <section class="start">
-<img src="icon.png" alt="">
-<h1>Perfect Ball Sort</h1>
-<p>A relaxing ball sort puzzle game by Umair Game Studio. Tap a tube, move the balls, and give every color its own tube.</p>
+<h1><img class="logo" src="logo.webp" alt="Perfect Ball Sort" width="1110" height="666"></h1>
+<p class="line">Tap a tube, move the balls, and give every color its own tube.</p>
+<p class="buttons"><span class="soon">Coming soon to Google Play</span></p>
+<div class="shots"><img src="start.webp" alt="The start screen"><img src="level.webp" alt="A level with eight tubes of colored balls"><img src="daily.webp" alt="The calendar of the daily challenge"></div>
+<ul><li>Relaxing: no timer, play at your own pace</li><li>Hundreds of levels with new surprises on the way</li><li>A new challenge every day</li><li>Backgrounds, tubes and balls to unlock</li></ul>
 </section>
 </main>
 <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:umairgamestudio@gmail.com">Contact us</a></nav>
